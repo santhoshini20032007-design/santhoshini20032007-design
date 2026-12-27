@@ -26,7 +26,7 @@ B.Sc. Biotechnology student interested in connecting molecular biology with comp
 | Project | Focus |
 |---|---|
 | [Computational Biology Projects](https://github.com/santhoshini20032007-design/computational-biology-projects) | Gene expression, DNA and protein sequence analysis, visualization and data integration |
-| [Bioinformatics Drug Prediction](https://github.com/santhoshini20032007-design/bioinformatics-drug-prediction) | Bioinformatics learning and drug-prediction practice |
+| [Synthetic Machine-Learning Demonstration](https://github.com/santhoshini20032007-design/bioinformatics-drug-prediction) | Random-data ML workflow; not a biological drug-prediction model |
 
 **Data note:** Some project exercises use simulated educational datasets. Please refer to each project README for its data source, methods and limitations. Simulated examples are not clinical data or experimental findings.
 
