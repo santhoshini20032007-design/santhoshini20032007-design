@@ -29,6 +29,7 @@ B.Sc. Biotechnology student interested in connecting molecular biology with comp
 | [Synthetic Machine-Learning Demonstration](https://github.com/santhoshini20032007-design/bioinformatics-drug-prediction) | Random-data ML workflow; not a biological drug-prediction model |
 | [Real Breast Cancer Dataset Analysis](https://github.com/santhoshini20032007-design/computational-biology-projects/tree/main/project-06-real-data-breast-cancer) | Public GEO cohort analysis using paired limma modelling |
 - [Independent Breast Cancer Cohort Validation (GSE42568)](https://github.com/santhoshini20032007-design/computational-biology-projects/tree/main/project-07-independent-validation-gse42568) — independent-cohort differential-expression workflow.
+- [Cross-Cohort Gene-Level Comparison](https://github.com/santhoshini20032007-design/computational-biology-projects/tree/main/project-08-cross-cohort-validation) — compare gene-level evidence across two independent GEO cohorts.
 | [Paired Breast Cancer Gene-Expression Analysis](https://github.com/santhoshini20032007-design/computational-biology-projects/tree/main/project-06-gse15852-paired-expression) | Reproducible analysis of public GEO microarray data |
 
 **Data note:** Some project exercises use simulated educational datasets. Please refer to each project README for its data source, methods and limitations. Simulated examples are not clinical data or experimental findings.
